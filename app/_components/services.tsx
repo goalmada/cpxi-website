@@ -1,5 +1,5 @@
 // The 7 service lines and Growth/Technology split per CPMG-Positioning-v3.pdf
-// (Reuben's CPMG folder) — the same doc behind the navy/teal practice split.
+// (Reuben's CPMG folder).
 const GROWTH = [
   "Performance Marketing",
   "Search & Social",
@@ -16,7 +16,7 @@ const TECHNOLOGY = [
 
 export function Services() {
   return (
-    <section className="border-t border-surface-border px-6 py-24 sm:px-10 lg:px-16 lg:py-32">
+    <section className="band-light border-t border-surface-border px-6 py-24 sm:px-10 lg:px-16 lg:py-32">
       <div className="mx-auto max-w-7xl text-center">
         <span className="text-sm font-medium uppercase tracking-wider text-muted sm:text-base">
           What We Do
@@ -27,12 +27,10 @@ export function Services() {
         <div className="mx-auto mt-14 grid max-w-3xl grid-cols-1 gap-12 text-left md:grid-cols-2 lg:gap-20">
           <ServiceColumn
             label="Growth"
-            color="accent"
             items={GROWTH}
           />
           <ServiceColumn
             label="Technology"
-            color="navy"
             items={TECHNOLOGY}
           />
         </div>
@@ -43,21 +41,16 @@ export function Services() {
 
 function ServiceColumn({
   label,
-  color,
   items,
 }: {
   label: string;
-  color: "accent" | "navy";
   items: readonly string[];
 }) {
-  const accentClass = color === "accent" ? "text-accent" : "text-navy";
-  const ruleClass = color === "accent" ? "bg-accent" : "bg-navy";
-
   return (
     <div>
       <div className="flex items-center gap-3">
-        <span className={`h-px w-8 ${ruleClass}`} aria-hidden />
-        <span className={`text-lg font-semibold uppercase tracking-wide sm:text-xl ${accentClass}`}>
+        <span className="h-px w-8 bg-muted" aria-hidden />
+        <span className="text-lg font-semibold uppercase tracking-wide text-muted sm:text-xl">
           {label}
         </span>
       </div>

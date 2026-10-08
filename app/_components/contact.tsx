@@ -4,7 +4,7 @@ export function Contact() {
   return (
     <section
       id="contact"
-      className="border-t border-surface-border px-6 py-24 sm:px-10 lg:px-16 lg:py-32"
+      className="band-light border-t border-surface-border px-6 py-24 sm:px-10 lg:px-16 lg:py-32"
     >
       <div className="mx-auto grid max-w-7xl grid-cols-1 gap-12 lg:grid-cols-[1fr_1fr] lg:gap-16">
         <div className="flex flex-col">

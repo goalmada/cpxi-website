@@ -1,10 +1,13 @@
 @import "tailwindcss";
 
 :root {
-  --background: #0a0f1e;
-  --foreground: #f4f4f5;
-  --muted: #9ca3af;
-  --accent: #0d9488;
+  /* Neutral ground; the logo cyan is the only color and marks interactive things. */
+  --background: #000000;
+  --foreground: #f5f5f7;
+  --muted: #a1a1a6;
+  --accent: #00b2e6;
+  /* Label color on an accent fill: black on cyan measures 8.5:1, white only 2.5:1. */
+  --on-accent: #000000;
   --accent-hover: #14b8a6;
   /* CTA fills: darker teal so white label passes WCAG AA (5.5:1 vs 3.7:1 on --accent). */
   --accent-strong: #0f766e;
@@ -12,8 +15,22 @@
   /* Technology-practice blue, brightened from brand navy #1e40af which only
      hits 2.2:1 on this background — #3b82f6 measures 5.2:1. */
   --navy: #3b82f6;
-  --surface: #11172a;
-  --surface-border: rgba(255, 255, 255, 0.08);
+  --surface: #1d1d1f;
+  --surface-border: rgba(255, 255, 255, 0.12);
+}
+
+/* Light band: the same tokens redefined for a near-white section. Cyan is
+   darkened here because #00b2e6 only hits 2.5:1 on this ground. */
+.band-light {
+  --background: #f5f5f7;
+  --foreground: #1d1d1f;
+  --muted: #6e6e73;
+  --accent: #00709a;
+  --on-accent: #ffffff;
+  --surface: #ffffff;
+  --surface-border: rgba(0, 0, 0, 0.1);
+  background: var(--background);
+  color: var(--foreground);
 }
 
 @theme inline {
@@ -21,6 +38,7 @@
   --color-foreground: var(--foreground);
   --color-muted: var(--muted);
   --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
   --color-accent-hover: var(--accent-hover);
   --color-accent-strong: var(--accent-strong);
   --color-accent-strong-hover: var(--accent-strong-hover);

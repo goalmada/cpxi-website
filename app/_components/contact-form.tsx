@@ -100,7 +100,7 @@ export function ContactForm({ formId }: { formId: string }) {
       <button
         type="submit"
         disabled={status === "submitting"}
-        className="w-full rounded-md bg-accent-strong px-5 py-3 text-base font-semibold text-white transition-colors hover:bg-accent-strong-hover disabled:opacity-60"
+        className="w-full rounded-full bg-accent px-5 py-3 text-base font-semibold text-on-accent transition-opacity hover:opacity-85 disabled:opacity-60"
       >
         {status === "submitting" ? "Sending…" : "Send message"}
       </button>

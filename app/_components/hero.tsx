@@ -11,7 +11,7 @@ export function Hero() {
       <div className="mx-auto flex w-full max-w-4xl flex-col items-center py-14 text-center sm:py-20">
         <h1 className="text-4xl font-bold leading-[1.1] tracking-tight text-foreground sm:text-5xl lg:text-6xl">
           Performance marketing and technology{" "}
-          <span className="text-accent">for brands across Asia.</span>
+          for brands across Asia.
         </h1>
 
         <p className="mt-8 max-w-xl text-lg leading-relaxed text-muted sm:text-xl">
@@ -22,7 +22,7 @@ export function Hero() {
 
         <a
           href="#contact"
-          className="mt-10 inline-block rounded-md bg-accent-strong px-6 py-3 text-base font-semibold text-white transition-colors hover:bg-accent-strong-hover"
+          className="mt-10 inline-block rounded-full bg-accent px-7 py-3 text-base font-semibold text-on-accent transition-opacity hover:opacity-85"
         >
           Get in touch
         </a>
